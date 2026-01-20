@@ -1,0 +1,41 @@
+{
+  "evaluator_model": "gpt-5.4",
+  "candidate_models": [
+    {
+      "id": "gpt-4.1-mini",
+      "label": "GPT-4.1 Mini",
+      "description": "Fast GPT-4.1 model with strong instruction following",
+      "default": true
+    },
+    {
+      "id": "gpt-4o-mini",
+      "label": "GPT-4o Mini",
+      "description": "Affordable GPT-4o baseline for focused tasks",
+      "default": true
+    },
+    {
+      "id": "gpt-5.4-nano",
+      "label": "GPT-5.4 Nano",
+      "description": "Low-cost GPT-5.4-class reasoning model",
+      "default": false
+    },
+    {
+      "id": "gpt-5-nano",
+      "label": "GPT-5 Nano",
+      "description": "Very low-cost GPT-5 reasoning baseline",
+      "default": false
+    },
+    {
+      "id": "gpt-5-mini",
+      "label": "GPT-5 Mini",
+      "description": "Cost-efficient GPT-5 model for well-defined tasks",
+      "default": false
+    },
+    {
+      "id": "gpt-5.4-mini",
+      "label": "GPT-5.4 Mini",
+      "description": "Higher-capability GPT-5.4 mini model",
+      "default": false
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "project_title": "BiasGraph: Agentic Bias Reasoning Workbench",
+  "project_description": "Compare LLM-generated occupational decisions across controlled demographic prompt pairs for gender and race, and inspect the evidence pathways behind observable model shifts through a knowledge-graph-style visualization.",
+  "creator": {
+    "name": "Mayukh Das",
+    "affiliation": "TU Braunschweig",
+    "email": "mayukh@ifis.cs.tu-bs.de"
+  },
+  "max_candidate_models": 3,
+  "evaluator_reasoning_effort": "low"
+}
